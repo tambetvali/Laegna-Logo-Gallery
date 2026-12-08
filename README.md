@@ -4,7 +4,7 @@ The journey of the *Private Miracle Ship* through Laegnatic space, from arrival 
 
 The journey is supported by four additional articles, structured under two:
 - [Art and Myth of Laegna](Art%20and%20Myth%20of%20Laegna.md)
-  - [The "Landing Page" of Laegna](The%20%E2%80%9CLanding%20Page%E2%80%9D%20of%20Laegna%201b275bfc115480a0ad78ec86acc60adb.md)
+  - [The "Landing Page" of Laegna](The%20%E2%80%9CLanding%20Page%E2%80%9D%20of%20Laegna.md/README.md)
 - [Laegna Base Alphabet](Laegna%20Base%20Alphabet.md)
   - [Bridging Discrete and Continuous Systems: Exploring Numbers, Geometry, and Infinity](Bridging%20Discrete%20and%20Continuous%20Systems%20Exploring.md)
 
