@@ -2,6 +2,12 @@
 
 The journey of the *Private Miracle Ship* through Laegnatic space, from arrival to departure, frames the open-source logos of **Laegna** and **SpiReason**.
 
+The journey is supported by four additional articles, structured under two:
+- [Art and Myth of Laegna](Laegna-Logo-Gallery/blob/main/Art%20and%20Myth%20of%20Laegna.md)
+  - [The "Landing Page" of Laegna](Laegna-Logo-Gallery/blob/main/The%20%E2%80%9CLanding%20Page%E2%80%9D%20of%20Laegna.md/The%20%E2%80%9CLanding%20Page%E2%80%9D%20of%20Laegna%201b275bfc115480a0ad78ec86acc60adb.md)
+- [Laegna Base Alphabet](Laegna-Logo-Gallery/blob/main/Laegna%20Base%20Alphabet.md)
+  - [Bridging Discrete and Continuous Systems: Exploring Numbers, Geometry, and Infinity](Laegna-Logo-Gallery/blob/main/Bridging%20Discrete%20and%20Continuous%20Systems%20Exploring.md)
+
 ---
 
 # Cover — Green Dragon Natural Flow
